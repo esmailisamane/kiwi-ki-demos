@@ -16,6 +16,7 @@ prüfe immer die Version, mit der getestet wurde. Modellverhalten ist nicht voll
 
 | Datum | Thema | Ordner |
 |---|---|---|
+| 24.11.2026 | KI ausgebrochen erklärt: So entkommen KI-Agenten aus der Sandbox – Checkliste mit sieben Regeln für deinen eigenen Agenten, Patch-Stand der Coding-Tools und alle Quellen zu OpenAI, Hugging Face und der Klage aus Kalifornien (Erklärvideo, keine Angriffsanleitung) | [2026-11-ki-ausgebrochen-erklaert](2026-11-ki-ausgebrochen-erklaert) |
 | 22.11.2026 | Lokale KI installieren: Alles für Anfänger (Ollama & LM Studio) – Spickzettel mit Modelltabelle für 8/16/32 GB, allen Befehlen, typischen Fehlern (`ollama ps`), Nur-lokal-Modus, Kontext und VS Code (nach offizieller Doku nachgebautes Tutorial) | [2026-11-lokale-ki-installieren](2026-11-lokale-ki-installieren) |
 | 19.11.2026 | Hermes Agent Deutsch: Installieren & einrichten – lokal mit Ollama – Checkliste (Ollama, Modell mit Tool Calling, Kontext 64K, `ollama launch hermes`, Memory, Skills, Telegram, Sicherheit) und vorsichtige Beispiel-Konfiguration (nach offizieller Doku nachgebautes Tutorial) | [2026-11-hermes-agent-ollama](2026-11-hermes-agent-ollama) |
 | 18.11.2026 | Claude Code Docker Sandbox: Agenten sicher laufen lassen – Checkliste mit allen `sbx`-Befehlen (Installation je System, Netzwerk-Regeln, Secrets, Clone-Modus) und Beispielprojekt „kiwi-kurse“ (nachgestelltes Tutorial nach offizieller Doku, nicht ausgeführt) | [2026-11-claude-code-docker-sandbox](2026-11-claude-code-docker-sandbox) |
