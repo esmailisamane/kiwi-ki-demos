@@ -1,0 +1,9 @@
+# Beispiel für ~/.codex/config.toml (Codex CLI)
+
+# Standardmodell und Denkstufe für jede Sitzung
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+
+# Internet im Modus Auto erlauben – nur in Projekten, denen du wirklich vertraust
+# [sandbox_workspace_write]
+# network_access = true
