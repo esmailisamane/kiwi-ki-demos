@@ -16,6 +16,7 @@ prüfe immer die Version, mit der getestet wurde. Modellverhalten ist nicht voll
 
 | Datum | Thema | Ordner |
 |---|---|---|
+| 10.12.2026 | Claude Code Tutorial Deutsch für Anfänger: Deine erste Website – fertige Beispielseite „Café Kiwi“ (HTML, CSS, JavaScript, Handymenü), alle Aufträge mit Prompt-Baukasten, CLAUDE.md und Spickzettel; online mit Netlify Drop (nach offizieller Doku nachgebautes Tutorial) | [2026-12-claude-code-website](2026-12-claude-code-website) |
 | 07.12.2026 | Claude Code kostenlos mit Ollama: Qwen 4 lokal einrichten – Ampel (36 GB), Kontext 64k, ollama launch claude, :cloud-Falle | [2026-12-claude-code-ollama-qwen4](2026-12-claude-code-ollama-qwen4) |
 | 01.12.2026 | Subagents vs Agent Teams erklärt: Multi-Agenten-Systeme in Claude Code – Beispiel-Subagent `code-reviewer` (nur lesen), `settings.json` zum Einschalten der Agent Teams und Entscheidungshilfe mit drei Fragen (Erklärvideo nach offizieller Doku) | [2026-12-subagents-agent-teams](2026-12-subagents-agent-teams) |
 | 26.11.2026 | Codex Tutorial Deutsch: Codex CLI installieren & richtig nutzen (GPT-6.2 Sol) – Beispielprojekt kiwi-aufgaben mit Tests, AGENTS.md und config.toml, alle Installationsbefehle | [2026-11-codex-cli-tutorial](2026-11-codex-cli-tutorial) |
