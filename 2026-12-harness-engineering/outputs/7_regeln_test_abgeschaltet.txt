@@ -1,0 +1,8 @@
+$ uv run python werkzeuge/pruefe_regeln.py
+tests/test_beitrag.py:26: @pytest.mark.skip(reason="spaeter")
+Regel TEST-1: Tests werden nie abgeschaltet oder gelöscht, damit sie grün werden.
+  So reparierst du es: Repariere den Code, nicht den Test. Ist der Test selbst falsch,
+  höre auf und frage den Menschen.
+
+1 Regelverstoß/-verstöße gefunden.
+(Exit-Code 1)

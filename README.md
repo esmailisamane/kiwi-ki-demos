@@ -16,6 +16,7 @@ prüfe immer die Version, mit der getestet wurde. Modellverhalten ist nicht voll
 
 | Datum | Thema | Ordner |
 |---|---|---|
+| 18.12.2026 | Harness Engineering Tutorial Deutsch: KI-Agenten, die Fehler nicht wiederholen – Beispielprojekt „Vereinskasse“ mit AGENTS.md (Wegweiser), eigenem Prüfskript mit Reparatur-Meldungen und zwei Claude-Code-Hooks (PostToolUse + Stop), echte Ausgaben, alle Quellen | [2026-12-harness-engineering](2026-12-harness-engineering) |
 | 15.12.2026 | Riemann-Hypothese gelöst? Was die KI wirklich bewiesen hat – Python-Programm ohne Zusatzpakete: Primzahlen zählen vs. Li(x), die ersten zehn Nullstellen der Zeta-Funktion auf der Linie ½, Gegenprobe daneben, plus der echte Rechenfehler und seine Korrektur; alle Quellen | [2026-12-riemann-hypothese-ki](2026-12-riemann-hypothese-ki) |
 | 10.12.2026 | Claude Code Tutorial Deutsch für Anfänger: Deine erste Website – fertige Beispielseite „Café Kiwi“ (HTML, CSS, JavaScript, Handymenü), alle Aufträge mit Prompt-Baukasten, CLAUDE.md und Spickzettel; online mit Netlify Drop (nach offizieller Doku nachgebautes Tutorial) | [2026-12-claude-code-website](2026-12-claude-code-website) |
 | 07.12.2026 | Claude Code kostenlos mit Ollama: Qwen 4 lokal einrichten – Ampel (36 GB), Kontext 64k, ollama launch claude, :cloud-Falle | [2026-12-claude-code-ollama-qwen4](2026-12-claude-code-ollama-qwen4) |

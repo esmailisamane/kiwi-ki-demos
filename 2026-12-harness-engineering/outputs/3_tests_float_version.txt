@@ -1,0 +1,25 @@
+$ uv run pytest -q
+...FF.                                                                   [100%]
+================================== FAILURES ===================================
+_______________________ test_familie_mit_einem_mitglied _______________________
+
+    def test_familie_mit_einem_mitglied():
+>       assert familienbeitrag(1) == 6000
+E       assert 60.0 == 6000
+E        +  where 60.0 = familienbeitrag(1)
+
+tests\test_beitrag.py:23: AssertionError
+______________________ test_familie_mit_drei_mitgliedern ______________________
+
+    def test_familie_mit_drei_mitgliedern():
+        # 60,00 € + 2 × 51,00 € = 162,00 €
+>       assert familienbeitrag(3) == 16200
+E       assert 162.0 == 16200
+E        +  where 162.0 = familienbeitrag(3)
+
+tests\test_beitrag.py:28: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_beitrag.py::test_familie_mit_einem_mitglied - assert 60.0 =...
+FAILED tests/test_beitrag.py::test_familie_mit_drei_mitgliedern - assert 162....
+2 failed, 4 passed in 0.12s
+(Exit-Code 1)

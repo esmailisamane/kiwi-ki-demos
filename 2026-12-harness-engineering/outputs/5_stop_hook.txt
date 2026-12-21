@@ -1,0 +1,10 @@
+# Stop-Hook, stop_hook_active=false (stderr):
+Du bist noch nicht fertig: Die Tests schlagen fehl.
+FAILED tests/test_beitrag.py::test_familie_mit_einem_mitglied - assert 60.0 =...
+FAILED tests/test_beitrag.py::test_familie_mit_drei_mitgliedern - assert 162....
+2 failed, 4 passed in 0.11s
+Repariere den Code (nicht die Tests) und lass die Tests danach erneut laufen.
+(Exit-Code 2)
+
+# Stop-Hook, stop_hook_active=true:
+(Exit-Code 0)

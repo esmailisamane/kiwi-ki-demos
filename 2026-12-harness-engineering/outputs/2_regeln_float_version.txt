@@ -1,0 +1,13 @@
+$ uv run python werkzeuge/pruefe_regeln.py
+kasse/beitrag.py:10: JAHRESBEITRAG = 60.00
+Regel GELD-1: Beträge sind ganze Cent (int), nie Kommazahlen (float).
+  So reparierst du es: 19.99 -> 1999, Prozent mit prozent_von() aus kasse/geld.py,
+  Anzeige mit euro_text(). Siehe docs/geld.md.
+
+kasse/beitrag.py:11: FAMILIEN_RABATT = 0.15
+Regel GELD-1: Beträge sind ganze Cent (int), nie Kommazahlen (float).
+  So reparierst du es: 19.99 -> 1999, Prozent mit prozent_von() aus kasse/geld.py,
+  Anzeige mit euro_text(). Siehe docs/geld.md.
+
+2 Regelverstoß/-verstöße gefunden.
+(Exit-Code 1)

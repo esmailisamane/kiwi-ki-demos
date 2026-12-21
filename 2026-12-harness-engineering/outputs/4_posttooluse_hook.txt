@@ -1,0 +1,11 @@
+# PostToolUse-Hook nach Write auf kasse/beitrag.py (stderr):
+kasse/beitrag.py:10: JAHRESBEITRAG = 60.00
+Regel GELD-1: Beträge sind ganze Cent (int), nie Kommazahlen (float).
+  So reparierst du es: 19.99 -> 1999, Prozent mit prozent_von() aus kasse/geld.py,
+  Anzeige mit euro_text(). Siehe docs/geld.md.
+
+kasse/beitrag.py:11: FAMILIEN_RABATT = 0.15
+Regel GELD-1: Beträge sind ganze Cent (int), nie Kommazahlen (float).
+  So reparierst du es: 19.99 -> 1999, Prozent mit prozent_von() aus kasse/geld.py,
+  Anzeige mit euro_text(). Siehe docs/geld.md.
+(Exit-Code 2)
