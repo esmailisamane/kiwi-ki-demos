@@ -1,0 +1,26 @@
+test_a1_rueckgabedatum_nach_14_tagen (tests.test_ausleihe.TestAusleihe) ... ok
+test_a2_verliehenes_werkzeug_abgelehnt (tests.test_ausleihe.TestAusleihe) ... ok
+test_a3_hoechstens_zwei_werkzeuge (tests.test_ausleihe.TestAusleihe) ... ok
+test_a4_am_rueckgabedatum_noch_puenktlich (tests.test_ausleihe.TestAusleihe) ... FAIL
+test_a4_am_tag_danach_ueberfaellig (tests.test_ausleihe.TestAusleihe) ... ok
+test_a5_zurueckgegeben_wieder_frei (tests.test_ausleihe.TestAusleihe) ... ok
+
+======================================================================
+FAIL: test_a4_am_rueckgabedatum_noch_puenktlich (tests.test_ausleihe.TestAusleihe)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests\test_ausleihe.py", line 29, in test_a4_am_rueckgabedatum_noch_puenktlich
+    self.assertEqual(self.verleih.ueberfaellige(heute=date(2027, 3, 15)), [])
+AssertionError: Lists differ: [Ausleihe(werkzeug='Bohrmaschine', mitglie[47 chars]15))] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+Ausleihe(werkzeug='Bohrmaschine', mitglied='Mina', rueckgabe_bis=datetime.date(2027, 3, 15))
+
+- [Ausleihe(werkzeug='Bohrmaschine', mitglied='Mina', rueckgabe_bis=datetime.date(2027, 3, 15))]
++ []
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+FAILED (failures=1)

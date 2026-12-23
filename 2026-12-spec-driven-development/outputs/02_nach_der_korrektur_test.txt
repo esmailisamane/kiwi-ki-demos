@@ -1,0 +1,11 @@
+test_a1_rueckgabedatum_nach_14_tagen (tests.test_ausleihe.TestAusleihe) ... ok
+test_a2_verliehenes_werkzeug_abgelehnt (tests.test_ausleihe.TestAusleihe) ... ok
+test_a3_hoechstens_zwei_werkzeuge (tests.test_ausleihe.TestAusleihe) ... ok
+test_a4_am_rueckgabedatum_noch_puenktlich (tests.test_ausleihe.TestAusleihe) ... ok
+test_a4_am_tag_danach_ueberfaellig (tests.test_ausleihe.TestAusleihe) ... ok
+test_a5_zurueckgegeben_wieder_frei (tests.test_ausleihe.TestAusleihe) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
