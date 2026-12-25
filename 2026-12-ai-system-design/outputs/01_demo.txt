@@ -1,0 +1,41 @@
+
+lena: Meine Kopfhörer sind kaputt. Ich möchte mein Geld zurück. Bestellung A-1042, lena@example.com
+Bot: Ausführliche Antwort: Die Erstattung für Kopfhörer wird geprüft.
+  Eingang    E-Mail ersetzt
+  Router     erstattung
+  Bestellung A-1042
+  Freigabe   wartet auf Mensch: A-1042, 79 Euro
+  Gateway    grosses_modell
+  Ausgang    ok
+  Offene Freigaben: [('A-1042', 79)]
+
+lena: Wie lange kann ich Ware zurückgeben?
+Bot: Antwort: Du kannst Ware innerhalb von 30 Tagen nach der Lieferung zurückgeben.
+  Eingang    ok
+  Router     faq
+  Suche      1 Treffer
+  Gateway    kleines_modell
+  Ausgang    ok
+
+tom: Wie lange kann ich Ware zurückgeben?
+Bot: Antwort: Du kannst Ware innerhalb von 30 Tagen nach der Lieferung zurückgeben.
+  Eingang    ok
+  Router     faq
+  Cache      Treffer
+
+tom: Ich möchte mein Geld zurück für A-1042
+Bot: Ausführliche Antwort: Zu dieser Bestellung finden wir nichts in deinem Konto.
+  Eingang    ok
+  Router     erstattung
+  Bestellung kein Zugriff
+  Gateway    grosses_modell
+  Ausgang    ok
+
+tom: Wie lange dauert der Versand?
+Bot: Ausführliche Antwort: Der Versand dauert zwei bis vier Werktage.
+  Eingang    ok
+  Router     faq
+  Suche      1 Treffer
+  Gateway    kaputt ausgefallen
+  Gateway    grosses_modell
+  Ausgang    ok

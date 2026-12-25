@@ -16,6 +16,7 @@ prüfe immer die Version, mit der getestet wurde. Modellverhalten ist nicht voll
 
 | Datum | Thema | Ordner |
 |---|---|---|
+| 25.12.2026 | AI System Design Tutorial Deutsch: LLM, RAG, AI Agents – kleiner Shop-Assistent in Python (ohne API-Schlüssel, Modelle als Platzhalter) mit Guardrails, Router, Cache, Freigabe, Gateway mit Fallback und Trace; der Cache-Fehler und seine Korrektur, 6 Tests, Checkliste, alle Quellen | [2026-12-ai-system-design](2026-12-ai-system-design) |
 | 22.12.2026 | Spec-Driven Development erklärt: Erst die Spec, dann schreibt die KI den Code – Beispielprojekt „Werkzeugverleih“ mit Verfassung, spec.md (WENN … DANN MUSS DAS SYSTEM …), plan.md, tasks.md, Code und 6 Tests; der echte Fehler am Rückgabetag und seine Korrektur; Spec Kit, Kiro, OpenSpec, alle Quellen | [2026-12-spec-driven-development](2026-12-spec-driven-development) |
 | 18.12.2026 | Harness Engineering Tutorial Deutsch: KI-Agenten, die Fehler nicht wiederholen – Beispielprojekt „Vereinskasse“ mit AGENTS.md (Wegweiser), eigenem Prüfskript mit Reparatur-Meldungen und zwei Claude-Code-Hooks (PostToolUse + Stop), echte Ausgaben, alle Quellen | [2026-12-harness-engineering](2026-12-harness-engineering) |
 | 15.12.2026 | Riemann-Hypothese gelöst? Was die KI wirklich bewiesen hat – Python-Programm ohne Zusatzpakete: Primzahlen zählen vs. Li(x), die ersten zehn Nullstellen der Zeta-Funktion auf der Linie ½, Gegenprobe daneben, plus der echte Rechenfehler und seine Korrektur; alle Quellen | [2026-12-riemann-hypothese-ki](2026-12-riemann-hypothese-ki) |

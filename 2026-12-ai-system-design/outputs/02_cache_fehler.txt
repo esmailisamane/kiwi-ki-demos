@@ -1,0 +1,6 @@
+--- Falsch: alles wird gespeichert ---
+lena: Antwort: Kopfhörer: zugestellt
+tom: Antwort: Kopfhörer: zugestellt
+--- Richtig: nur allgemeine Fragen ---
+lena: Antwort: Kopfhörer: zugestellt
+tom: Antwort: USB-Kabel: unterwegs

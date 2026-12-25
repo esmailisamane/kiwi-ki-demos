@@ -1,0 +1,11 @@
+test_alle_modelle_aus_fuehrt_zum_menschen (test_shopbot.ShopbotTest) ... ok
+test_bestellstatus_kommt_nie_aus_dem_cache (test_shopbot.ShopbotTest) ... ok
+test_email_wird_ersetzt (test_shopbot.ShopbotTest) ... ok
+test_fremde_bestellung_ist_gesperrt (test_shopbot.ShopbotTest) ... ok
+test_rueckgabefrist_steht_in_der_antwort (test_shopbot.ShopbotTest) ... ok
+test_teure_erstattung_wartet_auf_freigabe (test_shopbot.ShopbotTest) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
