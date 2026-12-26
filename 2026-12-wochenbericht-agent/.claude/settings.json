@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(python zahlen.py)", "Bash(python pruefen.py)", "Edit(/berichte/**)"],
+    "deny": ["Edit(/woche/**)", "Edit(/zahlen.py)", "Edit(/pruefen.py)"]
+  }
+}
