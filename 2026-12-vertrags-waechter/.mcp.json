@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vertraege": {
+      "command": "python",
+      "args": ["server.py", "--rechte", "entwurf"]
+    }
+  }
+}

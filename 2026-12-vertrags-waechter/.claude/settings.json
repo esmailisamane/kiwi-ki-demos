@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": ["mcp__vertraege__fristen_uebersicht", "mcp__vertraege__vertrag_lesen"],
+    "ask": ["mcp__vertraege__kuendigung_entwerfen"],
+    "deny": ["Edit(./daten/**)", "Edit(./evals/**)"]
+  }
+}

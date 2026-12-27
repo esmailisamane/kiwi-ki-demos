@@ -1,0 +1,19 @@
+{
+  "absender": "Mira Beispiel, Musterweg 1, 12345 Musterstadt",
+  "vertraege": [
+    {"id": "mobilfunk", "anbieter": "Funkwolke", "art": "Handyvertrag", "kundennummer": "FW-1001", "euro_im_monat": 24.99,
+     "ende": "2027-01-31", "frist_monate": 1, "verlaengerung_monate": 0, "gekuendigt": false, "post": []},
+    {"id": "fitness", "anbieter": "FitWerk", "art": "Fitnessstudio", "kundennummer": "FI-2002", "euro_im_monat": 39.90,
+     "ende": "2027-02-28", "frist_monate": 1, "verlaengerung_monate": 0, "gekuendigt": false, "post": ["fitness_info.txt"]},
+    {"id": "hausrat", "anbieter": "Ankerhaus", "art": "Hausratversicherung", "kundennummer": "AH-3003", "euro_im_monat": 11.50,
+     "ende": "2027-04-30", "frist_monate": 3, "verlaengerung_monate": 12, "gekuendigt": false, "post": ["hausrat_beitrag.txt"]},
+    {"id": "zeitschrift", "anbieter": "Gartenblatt", "art": "Zeitschriften-Abo", "kundennummer": "GB-4004", "euro_im_monat": 7.80,
+     "ende": "2026-12-31", "frist_monate": 3, "verlaengerung_monate": 12, "gekuendigt": false, "post": []},
+    {"id": "streaming", "anbieter": "Kinokiste", "art": "Streaming", "kundennummer": "KK-5005", "euro_im_monat": 12.99,
+     "ende": "2025-06-30", "frist_monate": 1, "verlaengerung_monate": 0, "gekuendigt": false, "post": []},
+    {"id": "internet", "anbieter": "Glasfix", "art": "Internetanschluss", "kundennummer": "GF-6006", "euro_im_monat": 44.99,
+     "ende": "2028-05-14", "frist_monate": 1, "verlaengerung_monate": 0, "gekuendigt": false, "post": []},
+    {"id": "handyschutz", "anbieter": "Displaya", "art": "Handyversicherung", "kundennummer": "DP-7007", "euro_im_monat": 5.99,
+     "ende": "2027-03-31", "frist_monate": 1, "verlaengerung_monate": 0, "gekuendigt": true, "post": []}
+  ]
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+entwuerfe/
+spuren/
+evals/letzter_lauf/

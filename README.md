@@ -16,6 +16,7 @@ prüfe immer die Version, mit der getestet wurde. Modellverhalten ist nicht voll
 
 | Datum | Thema | Ordner |
 |---|---|---|
+| 27.12.2026 | MCP Server Tutorial Deutsch: KI Agent mit Python und Claude Code – der Vertrags-Wächter nennt Kündigungsfristen und schreibt Entwürfe: MCP 2026-07-28, Leserechte, Schutz vor Prompt Injection, 20 Evals, Tracing (mit Tests) | [2026-12-vertrags-waechter](2026-12-vertrags-waechter) |
 | 26.12.2026 | KI Agenten erstellen mit Claude: Tutorial Deutsch für Anfänger – Wochenbericht-Agent für Claude Code mit CLAUDE.md, zwei Python-Programmen (rechnen und prüfen), Skill und Rechten; Quelle hinter jedem Satz, 7 Tests, Studien als Hintergrund | [2026-12-wochenbericht-agent](2026-12-wochenbericht-agent) |
 | 25.12.2026 | AI System Design Tutorial Deutsch: LLM, RAG, AI Agents – kleiner Shop-Assistent in Python (ohne API-Schlüssel, Modelle als Platzhalter) mit Guardrails, Router, Cache, Freigabe, Gateway mit Fallback und Trace; der Cache-Fehler und seine Korrektur, 6 Tests, Checkliste, alle Quellen | [2026-12-ai-system-design](2026-12-ai-system-design) |
 | 22.12.2026 | Spec-Driven Development erklärt: Erst die Spec, dann schreibt die KI den Code – Beispielprojekt „Werkzeugverleih“ mit Verfassung, spec.md (WENN … DANN MUSS DAS SYSTEM …), plan.md, tasks.md, Code und 6 Tests; der echte Fehler am Rückgabetag und seine Korrektur; Spec Kit, Kiro, OpenSpec, alle Quellen | [2026-12-spec-driven-development](2026-12-spec-driven-development) |
